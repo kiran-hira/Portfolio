@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en"><!--lang attribute helps to provide wanted language to the webpage-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="style.css">
+
+    <title>PORTFOLIO</title>
+</head>
+<body>
+    
+    <!-- NAVBAR -->
+    <nav>
+        <div class="left">
+            <a href="/">Kiran Hira</a>
+        </div>
+        <div class="right">
+            <a href="https://github.com/kiran-hira" target="_blank" rel="noopener no-referrer"><i class="fa-brands fa-github"></i>
+                <span>Github</span>
+            </a>
+            <a href="https://www.linkedin.com/in/kiran-hira-1a3399288/" target="_blank" rel="noopener no-referrer"><i class="fa-brands fa-square-linkedin"></i>
+                <span>Linkedin</span>
+            </a>
+            <a href="mailto:kiranhira1106@gmail.com" ><i class="fa-solid fa-envelope"></i>
+                <span>Email</span>
+            </a>
+            
+        </div>
+    </nav>
+
+    <main>
+    <!-- section 1:intro -->
+        <section class="hero-section">
+            <div class="text">
+                <h2>Hi,I'm Kiran 👋</h2>
+                <p>I'm a passionate and detail-oriented individual who thrives on learning and exploring new opportunities in tech. Whether it's diving into automation testing, analyzing data, or understanding user behavior through design, I bring a proactive mindset and a willingness to grow with every challenge I take on.<br>
+
+                I believe in continuous learning, collaborative teamwork, and staying updated with industry trends. My journey so far has taught me not only technical skills but also the value of communication, adaptability, and a positive attitude in the workplace.<br>
+
+                Currently exploring opportunities that allow me to learn, contribute, and make a meaningful impact. Let’s connect if you’re someone who values growth, innovation, and fresh perspectives.</p>
+                <div class="links">
+                    <a href="#skills">
+                        <i class="fa-solid fa-code"></i>
+                        <span>Skills</span>
+                    </a>
+                    <a href="#testimony">
+                        <i class="fa-solid fa-pen-to-square"></i>
+                        <span>Testimony</span>
+                    </a>
+                    <a href="#contact">
+                        <i class="fa-regular fa-address-card"></i>
+                        <span>Contact</span>
+                    </a>
+                </div>
+            </div>
+            <div class="headshot">
+                <img src="image/uni.jpg"  alt="kiran hira">
+            </div>
+        </section>
+
+    <!-- section 2:skills -->
+        <section id="skills" class="skills-section">
+            <h2>Skills</h2>
+            <div class="text">
+                <p>I am a passionate and dedicated programmer with hands-on experience in multiple programming languages and technologies. My core skills include C programming for foundational logic building and system-level programming, along with Python for scripting, automation, and web development. I have developed dynamic web applications using HTML, CSS, and the Django framework, ensuring both functional and visually appealing user experiences. Additionally, I am well-versed in Java, enabling me to create robust, object-oriented solutions and backend systems. With this versatile skill set, I am capable of building end-to-end software solutions that are efficient, scalable, and user-friendly.</p>
+            </div>
+            <div class="cells">
+                <div class="cell">
+                    <img src="image/html.jpg" alt="html logo">
+                    <span>HTML</span>
+                </div>
+
+                <div class="cell">
+                    <img src="image/css.png" alt="css logo">
+                    <span>CSS</span>
+                </div>
+
+                <div class="cell">
+                    <img src="image/c.png" alt="c logo">
+                    <span>C</span>
+                </div>
+
+                <div class="cell">
+                    <img src="image/python.png" alt="python logo">
+                    <span>Python</span>
+                </div>
+
+                <div class="cell">
+                    <img src="image/java.png" alt="java logo">
+                    <span>Java</span>
+                </div>
+            </div>
+        </section>
+
+    <!-- section 3:testimony -->
+        <section id="testimony" class="testimony-section">
+            <h2>Testimony</h2>
+            <div class="group">
+                <div class="person-details">
+                    <img src="image/b&w.jpg" height="200" width="200">
+                    <p>Priya</p>
+                    <p>Lorem ipsum dolor sit amet.</p>
+                </div>
+                <div class="text">
+                    "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quis, magni quia! Reiciendis et quod quae itaque ad nostrum laudantium voluptates, omnis, enim ratione fugit molestias architecto eum asperiores! Neque fuga autem nobis dolorum dolorem accusantium, odio harum! Sed quibusdam ut dolores officia quod pariatur beatae, asperiores tempore, tempora quo in."
+                </div>
+            </div>
+        </section>
+
+    <!-- section 4:contact me -->
+        <section id="contact" class="contact-section">
+            <h2>Contact</h2>
+            <div class="group">
+                <div class="text">
+                    "Get in Touch
+                    I’m always open to new opportunities, collaborations, or just a good tech conversation! Whether you have a question, a project idea, or simply want to connect, feel free to reach out. You can contact me via email or connect with me through my social media profiles linked below. Let’s create something amazing together!"
+                </div>
+                <form >
+                    <label for="name">Name</label>
+                    <input type="text" id="name">
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email">
+
+                    <label for="message">Message</label>
+                    <textarea  id="message" cols="30" rows="10"></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
